@@ -1,0 +1,37 @@
+/* .navbar-brand{
+    height: 28px;
+    width: 28px;
+     background-color: black; 
+    background-image:url(./collective.webp) ;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgb(113, 44, 249)
+    
+    
+}
+.dropdown-item{
+    text-decoration: none;
+}
+.active-1{
+ margin-left: 100px;
+
+}
+.active{
+    margin-left: 30px;
+} */
+/* body{
+    background-color: red;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+} */
+/* @media only screen and (max-width: 600px) {
+  .item1 {grid-area: 1 / span 6;}
+  .item2 {grid-area: 2 / span 6;}
+  .item3 {grid-area: 3 / span 6;}
+  .item4 {grid-area: 4 / span 6;}
+  .item5 {grid-area: 5 / span 6;}
+} */
